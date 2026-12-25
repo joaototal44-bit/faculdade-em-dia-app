@@ -1,0 +1,13 @@
+Faculdade em Dia
+© 2026 · Criado por Estúdio Cafuné · Todos os direitos reservados
+
+O código, os textos, as telas, a marca, o mascote Cafuné e os outros desenhos deste app são protegidos pela
+Lei do Software (9.609/1998) e pela Lei de Direitos Autorais (9.610/1998).
+
+Você pode usar o app de graça e compartilhar o link.
+Sem autorização por escrito, não pode copiar, modificar, redistribuir ou vender o app nem partes dele.
+
+Este repositório está aberto só para o site funcionar. Ele não é um projeto de código aberto.
+
+Exceções, que seguem as próprias licenças: as fontes Manrope e Poppins (SIL Open Font License, na pasta fontes)
+e os sons de domínio público (CC0).
